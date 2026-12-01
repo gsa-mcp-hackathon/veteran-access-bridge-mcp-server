@@ -21,10 +21,10 @@ hide:
   <section class="vab-demo-stage" aria-label="Demonstration video and call chapters">
     <div class="vab-demo-video-card">
       <video id="avery-demo-video" controls playsinline preload="metadata" poster="../assets/avery-demo-poster.jpg" aria-label="Recorded Avery Primary Care synthetic scheduling demonstration">
-        <source src="../assets/avery-demo.mp4" type="video/mp4">
-        <p>Video playback is unavailable. <a href="../assets/avery-demo.mp4">Open the recorded MP4</a>.</p>
+        <source src="assets/avery-demo.mp4" type="video/mp4">
+        <p>Video playback is unavailable. <a href="assets/avery-demo.mp4">Open the recorded MP4</a>.</p>
       </video>
-      <div class="vab-demo-video-foot"><span>Synthetic Primary Care call · appointment booked for Dec 4, 2026</span><a href="../assets/avery-demo.mp4">Open full video ↗</a></div>
+      <div class="vab-demo-video-foot"><span>Synthetic Primary Care call · appointment booked for Dec 4, 2026</span><a href="assets/avery-demo.mp4">Open full video ↗</a></div>
     </div>
     <div class="vab-demo-chapter-card" id="chapters">
       <div class="vab-demo-card-heading"><h2>☷ &nbsp; Call chapters</h2><span>Follow the conversation</span></div>
